@@ -1,5 +1,8 @@
 # RTC lifecycle reference
 
+[![Reference tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml)
+
+
 A small, dependency-free Python reference model for deterministic call-state transitions. This AI-assisted portfolio example was created separately from RealSaathi; it is not extracted production code.
 
 ## Run
